@@ -2,5 +2,5 @@ Welcome to the fpga-tidbits wiki! This is where the project documentation for fp
 
 Currently, the following wiki pages describing the per-folder functionality are available:
 
-[[dma]] - components for accessing external memory interfaces
-[[interfaces]] - several interface definitions (AXI MM, Convey)
+* [[dma]] - components for accessing external memory interfaces
+* [[interfaces]] - several interface definitions (AXI MM, Convey)
