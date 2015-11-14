@@ -4,3 +4,4 @@ Currently, the following wiki pages describing the per-folder functionality are 
 
 * [[dma]] - components for accessing external memory interfaces
 * [[interfaces]] - several interface definitions (AXI MM, Convey)
+* [[onchipmemory]] - for working with FPGA BRAMs
