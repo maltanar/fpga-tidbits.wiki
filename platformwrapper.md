@@ -1,4 +1,3 @@
-# TidbitsPlatformWrapper
 The fpga-tidbits platform wrapper has several components for building cross-platform hardware accelerators. You (as the developer) use a "standardized" set of interfaces for developing your accelerator, and use the platform wrapper to deploy it onto different FPGA cards/systems.
 
 ## Services
