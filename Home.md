@@ -6,3 +6,4 @@ Currently, the following wiki pages describing the per-folder functionality are 
 * [[interfaces]] - several interface definitions (AXI MM, Convey)
 * [[onchipmemory]] - for working with FPGA BRAMs
 * [[platformwrapper]] - for making cross-platform FPGA accelerators
+* [[profiler]] - for state monitoring/profiling
