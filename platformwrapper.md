@@ -31,9 +31,14 @@ The Main.scala of fpga-tidbits is configured to generate these examples. Try e.g
 
 ## Supported FPGA platforms
 Each FPGA platform to be targeted must be supported in the framework. Currently supported platforms are:
-* ZedBoard (software targets bare-metal)
-* Convey Wolverine WX690T
-* A "virtual platform" for testing in the Chisel emulator
+* ZedBoard (software targets bare-metal) -- use `ZedBoardWrapper`
+* Convey Wolverine WX690T -- use `WolverinePlatformWrapper`
+* A "virtual platform" for testing in the Chisel emulator -- use `TesterWrapper` but note that main memory is restricted to 512 MB
+
+## Building the hardware
+The generated Verilog must still be fed to FPGA synthesis with the appropriate top-level module. 
+* ZedBoard: can use the IP core under platform-wrapper/axi/ip-cores/ZedBoardWrapper with Vivado IP integrator to instantiate. Need to add the generated Verilog to the project, set manual compile order and move it to the top of the compilation order.
+* Convey Wolverine WX690T: use the cae_pers.v under platform-wrapper/convey as part of a Convey project, but remember to set the correct memory port count in the project's Makefile.
 
 ## Software and drivers
 Similar to the hardware-level adapters in the wrapper, there is a thin software layer for each target platform that implements the register access and memory coherency functions. These files are found under platform-wrapper/regdriver, here is a brief overview of what's there:
