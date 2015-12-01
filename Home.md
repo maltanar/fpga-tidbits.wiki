@@ -8,7 +8,8 @@ Welcome to the fpga-tidbits wiki! This is where the project documentation for fp
 
 * [[dma]] - for accessing external memory interfaces
 * [[interfaces]] - several interface definitions (AXI MM, Convey)
-* [[onchipmemory]] - for working with FPGA BRAMs
+* [[math]] - pipelined, streaming math operators
+* [[onchipmemory]] - FPGA dual-port BRAM and queues (BRAM and SRL-based)
 * [[platformwrapper]] - for making cross-platform FPGA accelerators
 * [[profiler]] - for state monitoring/profiling
 * [[regfile]] - register file with external read/write interface
