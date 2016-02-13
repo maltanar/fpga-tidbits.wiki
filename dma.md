@@ -4,7 +4,7 @@ Components for accessing external memory interfaces. These components operate on
 
 Currently, the implementation is much more "hardware" than what traditional DMA controllers look like; it is assumed that the access patterns are known at (hardware) compile time, and the appropriate multi-channel DMA systems are instantiated (so there is no enable/disabling of channels, setting of stride values etc. from software).
 
-Here is a brief overview of the components here:
+## Overview of Components
 
 GenericMemoryRequest and GenericMemoryResponse - bundles for representing memory requests and responses
 
@@ -17,11 +17,12 @@ ReadReqGen and WriteReqGen generate a stream of memory requests that can read/wr
 ReqInterleaver and RespDeinterleaver can be used to share a single memory port between several DMAs, creating a multichannel memory system. "routing functions" can be defined to associate request/response IDs with particular ports of the interleaver/deinterleaver. (Note that there isn't much point doing this unless the platform's  memory interface supports multiple outstanding transactions).
 
 
-TODOs:
+## TODO:
+* support write bursts
 * support sub-word reads and writes, only whole-word reads and writes have been tested so far (e.g. if the platform memory port is 64 bits wide, cannot do 32-bit reads or writes
 * restrict alignment checks
 * make burst sizes more parametrizable, platforms may not permit bursts without alignment
 * frequency optimizations, less combinational logic.
 * comb. loop issues in some cases with the RespDeinterleaver, can use QueuedDeinterleaver for now.
-* support strides and scatter-gather DMA
-* support software-programmable multichannel
+* support strides and scatter-gather DMA (ArrayReader / ArrayWriter does this to some extent)
+* support software-programmable multichannel (good old DMA)
