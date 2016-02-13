@@ -50,9 +50,12 @@ Similar to the hardware-level adapters in the wrapper, there is a thin software 
 
 When using your own accelerator's generated register driver, just pass the WrapperRegDriver pointer returned by initPlatform to the constructor.
 
+## Recent changes
+* support resetting the accelerator via register file accesses -- just write a 0 or 1 to the signature register to set reset low or high
+* ZedBoard Linux platform support (via totally unsafe mmap'ing the accelerator register memory addresses)
+
 ## TODO
-* support resetting the accelerator via register file accesses
-* add the signal-index mapping as part of the regdriver base interface
+* add the signal-index mapping data (a map of string -> int) as part of the regdriver base interface
 * add illegal memory address checks in the Tester (virtual platform)
 * allow declaring "constraints" on I/O signal values, and propagate these to the software driver (e.g. "value must be divisable by 4")
 * tighter packing of registers into the register file, it's at least 1 register per signal right now, regardless of the actual signal width
