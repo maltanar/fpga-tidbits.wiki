@@ -14,3 +14,5 @@ Welcome to the fpga-tidbits wiki! This is where the project documentation for fp
 * [[profiler]] - for state monitoring/profiling
 * [[regfile]] - register file with external read/write interface
 * [[streams]] - for working with streams, Decoupled (ready-valid) interfaces
+
+**How can I help?** See the [[TODOs]] page.
