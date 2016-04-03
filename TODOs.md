@@ -1,6 +1,7 @@
 General
 * write unit tests (JUnit + Chisel.Tester) for all components
 * write documentation
+* add synthesis result examples, similar to [Christopher Felton's alt.hdl](https://github.com/cfelton/alt.hdl)
 
 DMA
 * support write bursts (will need stateful interleavers, also stateful simplex adapters for Convey)
