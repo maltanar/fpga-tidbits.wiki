@@ -1,5 +1,6 @@
 General
 * write unit tests (JUnit + Chisel.Tester) for all components
+* write documentation
 
 DMA
 * support write bursts (will need stateful interleavers, also stateful simplex adapters for Convey)
